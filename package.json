@@ -1,0 +1,19 @@
+{
+  "name": "devpulse",
+  "version": "1.0.0",
+  "description": "技术资讯聚合平台 - 聚合 Hacker News、Dev.to 等开发者社区热门内容",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "node server/index.js",
+    "client": "cd client && npm run dev",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}

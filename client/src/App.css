@@ -1,0 +1,140 @@
+/* ====== Reset & Base ====== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: #f5f7fa;
+  color: #1a1a2e;
+  line-height: 1.6;
+}
+a { color: #2563eb; text-decoration: none; }
+a:hover { color: #1d4ed8; }
+
+/* ====== App Container ====== */
+.app { max-width: 860px; margin: 0 auto; padding: 0 16px 40px; }
+
+/* ====== Header ====== */
+.header {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  color: white;
+  padding: 32px 24px;
+  border-radius: 0 0 16px 16px;
+  margin-bottom: 16px;
+}
+.header-inner { max-width: 800px; margin: 0 auto; }
+.logo { font-size: 28px; font-weight: 800; letter-spacing: -0.5px; }
+.logo-icon { margin-right: 8px; }
+.subtitle { font-size: 13px; color: #94a3b8; margin-top: 6px; }
+
+/* ====== Stats Bar ====== */
+.stats-bar {
+  display: flex; gap: 12px; flex-wrap: wrap;
+  padding: 10px 16px; background: white;
+  border-radius: 10px; margin-bottom: 12px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+.stat-chip {
+  font-size: 12px; color: #64748b;
+  background: #f1f5f9; padding: 4px 10px; border-radius: 20px;
+}
+.stat-chip strong { font-weight: 600; }
+
+/* ====== Toolbar ====== */
+.toolbar {
+  display: flex; gap: 12px; align-items: center;
+  margin-bottom: 12px; flex-wrap: wrap;
+}
+.source-tabs { display: flex; gap: 4px; }
+.tab {
+  padding: 8px 16px; border: none;
+  background: white; color: #64748b;
+  border-radius: 8px; cursor: pointer;
+  font-size: 13px; font-weight: 500;
+  transition: all 0.15s;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+}
+.tab:hover { background: #e2e8f0; color: #334155; }
+.tab-active { background: #2563eb; color: white; box-shadow: 0 2px 8px rgba(37,99,235,0.3); }
+.tab-active:hover { background: #1d4ed8; color: white; }
+
+.search-box { flex: 1; min-width: 200px; }
+.search-box input {
+  width: 100%; padding: 8px 14px;
+  border: 2px solid #e2e8f0; border-radius: 8px;
+  font-size: 13px; outline: none;
+  transition: border-color 0.15s;
+}
+.search-box input:focus { border-color: #2563eb; }
+
+/* ====== Category Bar ====== */
+.category-bar {
+  display: flex; gap: 6px; flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.cat-chip {
+  padding: 5px 12px; border: 1px solid #e2e8f0;
+  background: white; color: #64748b;
+  border-radius: 20px; cursor: pointer;
+  font-size: 12px; transition: all 0.15s;
+}
+.cat-chip:hover { border-color: #2563eb; color: #2563eb; }
+.cat-active { background: #2563eb; color: white; border-color: #2563eb; }
+.cat-active:hover { background: #1d4ed8; color: white; }
+
+/* ====== Feed ====== */
+.result-count { font-size: 12px; color: #94a3b8; margin-bottom: 12px; }
+
+.card {
+  background: white; border-radius: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  transition: box-shadow 0.15s;
+  overflow: hidden;
+}
+.card:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+.card-body { padding: 16px 20px; }
+.card-meta { display: flex; gap: 8px; align-items: center; margin-bottom: 8px; }
+.source-badge { font-size: 11px; color: #64748b; font-weight: 500; }
+.category-tag {
+  font-size: 10px; background: #eff6ff; color: #2563eb;
+  padding: 2px 8px; border-radius: 10px;
+}
+.card-title { font-size: 16px; font-weight: 600; margin-bottom: 6px; line-height: 1.4; }
+.card-summary { font-size: 13px; color: #64748b; margin-bottom: 10px; line-height: 1.5; }
+.card-footer {
+  display: flex; gap: 16px; flex-wrap: wrap;
+  font-size: 12px; color: #94a3b8;
+}
+
+/* ====== Loading ====== */
+.loading {
+  text-align: center; padding: 60px 20px; color: #64748b;
+}
+.spinner {
+  width: 36px; height: 36px;
+  border: 3px solid #e2e8f0;
+  border-top-color: #2563eb;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin: 0 auto 16px;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ====== Empty ====== */
+.empty { text-align: center; padding: 60px 20px; color: #94a3b8; }
+.hint { font-size: 13px; margin-top: 8px; }
+
+/* ====== Footer ====== */
+.footer {
+  text-align: center; padding: 24px 0 0;
+  font-size: 12px; color: #94a3b8;
+  border-top: 1px solid #e2e8f0; margin-top: 24px;
+}
+.footer a { color: #64748b; }
+
+/* ====== Responsive ====== */
+@media (max-width: 600px) {
+  .toolbar { flex-direction: column; align-items: stretch; }
+  .source-tabs { overflow-x: auto; }
+  .card-body { padding: 12px 14px; }
+  .card-title { font-size: 14px; }
+}
